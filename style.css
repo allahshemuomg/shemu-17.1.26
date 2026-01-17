@@ -1,0 +1,80 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #851717;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+}
+ul {
+  list-style: none;
+}
+
+
+.menu li {
+  position: relative;
+}
+
+.menu > li > a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu > li > a:hover {
+  background: #358f57;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #444;
+  list-style: none;
+  min-width: 180px;
+  display: none;
+}
+
+.dropdown-menu li a {
+  padding: 12px 15px;
+  display: block;
+  color: white;
+}
+
+.dropdown-menu li a:hover {
+  background: #bbce15;
+}
+
+/* Show dropdown */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Sub-dropdown */
+.dropdown-sub {
+  position: relative;
+}
+
+.sub-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #555;
+  min-width: 180px;
+  display: none;
+}
+
+.dropdown-sub:hover .sub-menu {
+  display: block;
+}
